@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Archivos generados
+dist/
+
+# Archivos de entorno
+.env
+.env.*
+
+# Archivos del editor
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
